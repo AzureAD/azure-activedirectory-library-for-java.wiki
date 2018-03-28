@@ -2,11 +2,11 @@
 The Device Code Flow is a flow enabling text-only devices to participate in the authentication dance with Azure AD and all the power it brings despite their limitations. This is only for devices that don't offer an interactive authentication (web) experience. The principle is that the application will share with the user a code and the URL where he'll sign-in using another device enabling web interaction, then the application will wait until it gets confirmation from the STS that the has indeed signed-in before requesting a token. To use it, the application leverage two APIs: 
 
 
-
 | Returns                        | Method                                                       |
 | ------------------------------ | ------------------------------------------------------------ |
 | `Future<DeviceCode>`           | `acquireDeviceCode(String clientId, String resource, AuthenticationCallback<DeviceCode> callback)` |
 | `Future<AuthenticationResult>` | `acquireTokenByDeviceCode(DeviceCode deviceCode, AuthenticationCallback callback)` |
+
 
 The flow is the following:
 
