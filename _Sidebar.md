@@ -19,7 +19,7 @@
 - [Logging](Logging)
 
 ### FAQ & Common Issues
-- [FAQS]()
+- [FAQS](https://github.com/AzureAD/azure-activedirectory-library-for-java/wiki/FAQs)
 
 ### News
 - [Releases]()
