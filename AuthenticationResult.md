@@ -1,6 +1,6 @@
 # AuthenticationResult	
 
-### `AuthenticationResult` properties in ADAL.NET
+### `AuthenticationResult` properties in ADAL4J
 
 In all of the authentication flows, methods to acquire tokens return a Future`<AuthenticationResult>`.
 

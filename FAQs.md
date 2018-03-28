@@ -12,7 +12,7 @@ Acquiring token from a Security Token Service (STS) for a client application.
 
 ### What is ADAL4J?
 
-ADAL is available for many programming languages and platforms. ADAL4J is designed to be used in any application that run on the Java virtual machine. 
+ADAL is available for many programming languages and platforms. ADAL4J is designed to be used in any application that runs on the Java virtual machine. 
 
 
 
