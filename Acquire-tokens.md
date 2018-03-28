@@ -5,7 +5,7 @@ There are many ways of acquiring a token. Some require user interactions through
 #### Public client applications:
 
 - will often acquire token interactively, having the user sign-in.
-- It's also possible (but not recommended) to [get a token with a Username and password](https://github.com/AzureAD/azure-activedirectory-library-for-java/wiki/AcquiringTokensWithUsernamPassword)
+- It's also possible (but not recommended) to [get a token with a Username and password](https://github.com/AzureAD/azure-activedirectory-library-for-java/wiki/Acquiring-Tokens-with-username-and-password)
 - Finally for applications running on devices which don't have a Web browser, it's possible to acquire a token through the [device code](https://github.com/AzureAD/azure-activedirectory-library-for-java/wiki/DeviceCode) (Device Code) mechanism, which provides the user with a URL and a code. The user goes to web browser on another device, enters the code and signs-in, which has Azure AD get him/her a token back on the Web-browser-less device.
 
 #### Confidential client applications:
