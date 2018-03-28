@@ -3,7 +3,7 @@ ADAL4J has one class representing a connection to Azure AD: AuthenticationContex
 
 
 
-###What is AuthenticationContext: 
+### What is AuthenticationContext: 
 
 An `AuthenticationContext` represents the authority you want to use for gaining access to resources (ie the authority you refer to when you need tokens). The `AuthenticationContext` is:
 
@@ -17,7 +17,7 @@ It might be useful to think of the Authority as the source of identities/tokens,
 2. validateAuthority: a boolean flag which specifies whether to validate the authority before sending requests to it.
 3. service: is a construct that allows you to pass a task to be executed by a thread asynchronously. The executor service creates and maintains a reusable pool of threads for executing submitted tasks. In the case of ADAL, it will be asynchronous calls to acquire tokens.
 
-###Authority validation:
+### Authority validation:
 
 The *authority* needs to be set to the URL to the STS. Examples of valid authority are:
 
