@@ -1,4 +1,3 @@
-# Authentication Context: Connection to Azure AD
 
 ADAL4J has one class representing a connection to Azure AD: AuthenticationContext.
 
