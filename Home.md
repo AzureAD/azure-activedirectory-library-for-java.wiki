@@ -23,7 +23,7 @@ Microsoft Azure Active Directory Authentication Library for Java (com.microsoft.
 
  3. Instantiate a [AuthenticationContext](https://github.com/AzureAD/azure-activedirectory-library-for-java/wiki/ADAL-basics) : a connection to Azure AD
 
- 4. [Acquire a token](https://github.com/AzureAD/azure-activedirectory-library-for-java/wiki/AcquireTokens) for a user. This returns an [AuthenticationResult](https://github.com/AzureAD/azure-activedirectory-library-for-java/wiki/AuthenticationResult)
+ 4. [Acquire a token](https://github.com/AzureAD/azure-activedirectory-library-for-java/wiki/Acquire-tokens) for a user. This returns an [AuthenticationResult](https://github.com/AzureAD/azure-activedirectory-library-for-java/wiki/AuthenticationResult)
 
 5. [Use an access token](https://github.com/AzureAD/azure-activedirectory-library-for-dotnet/wiki/Using-the-acquired-token-to-call-a-protected-Web-API) to call a protected Web API
 
