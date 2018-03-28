@@ -17,7 +17,7 @@ Microsoft Azure Active Directory Authentication Library for Java (com.microsoft.
 
 #### Introduction:
 
- 1. [Why use ADAL4J](https://github.com/AzureAD/azure-activedirectory-library-for-java/wiki/WhyuseADAL4J )?
+ 1. [Why use ADAL4J](https://github.com/AzureAD/azure-activedirectory-library-for-java/wiki/Why use ADAL4J?)?
 
  2. **Pre-requisite**: Before using ADAL4J you will have to register you applications with Azure AD through the Azure portal (https://portal.azure). If you are not familiar with application registration, reading the following article will be valuable: [Integrating applications with Azure Active Directory](https://docs.microsoft.com/en-us/azure/active-directory/develop/active-directory-integrating-applications) 
 
