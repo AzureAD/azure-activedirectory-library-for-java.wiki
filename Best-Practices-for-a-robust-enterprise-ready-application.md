@@ -1,5 +1,3 @@
-# Best Practices for a robust enterprise ready application
-
 You've seen that with ADAL4J you can quite simply acquire a token for a protected Web API. you benefit from the token cache, and you don't have to handle yourself refreshing tokens.
 
 However, to build robust, enterprise ready applications, you will need to do a bit more. For instance you'll want to:
