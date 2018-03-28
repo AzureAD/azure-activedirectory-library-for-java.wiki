@@ -1,6 +1,4 @@
-#Acquire Tokens 
-
-###Acquiring a token: this depends on the kind of application
+### Acquiring a token depends on the kind of application
 
 There are many ways of acquiring a token. Some require user interactions through a web browser. Some don't require any user interactions. In general the way to acquire a token is different depending on if the application is a public client application (Desktop / Mobile) or a confidential client application (Web App, Web API, daemon application like a windows service)
 
@@ -18,11 +16,11 @@ There are many ways of acquiring a token. Some require user interactions through
 
 
 
-##ADAL4J APIs for corresponding flows
+## ADAL4J APIs for corresponding flows
 
 ### Public Client flows:
 
-#####Authorization Code Flow
+##### Authorization Code Flow
 
 | Returns                        | Method                                                       |
 | ------------------------------ | ------------------------------------------------------------ |
@@ -43,7 +41,7 @@ There are many ways of acquiring a token. Some require user interactions through
 
 ### Confidential Client flows: 
 
-#####Authorization Code Flow
+##### Authorization Code Flow
 
 | Returns                        | Method                                                       |
 | ------------------------------ | ------------------------------------------------------------ |
