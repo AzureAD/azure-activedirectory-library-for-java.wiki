@@ -2,7 +2,7 @@
 
 There are three types of client secrets in ADAL4J:
 
-	- Application Secrets
+- Application Secrets
 - Certificates
 - Optimized Client Assertions
 
@@ -28,7 +28,7 @@ This time, when the application is registered with AzureAD, it uploads the publi
 
 ​	
 
-###Client Assertion in ADAL4J
+### Client Assertion in ADAL4J
 
 There is another way for an application to prove its identity, providing a client assertion, using the `ClientAssertion` class.  To do so:
 
