@@ -25,8 +25,8 @@ Microsoft Azure Active Directory Authentication Library for Java (com.microsoft.
 
  4. [Acquire a token](https://github.com/AzureAD/azure-activedirectory-library-for-java/wiki/Acquire-tokens) for a user. This returns an [AuthenticationResult](https://github.com/AzureAD/azure-activedirectory-library-for-java/wiki/AuthenticationResult)
 
-5. [Use an access token](https://github.com/AzureAD/azure-activedirectory-library-for-dotnet/wiki/Using-the-acquired-token-to-call-a-protected-Web-API) to call a protected Web API
+5. [Use an access token]() to call a protected Web API
 
-6. Follow [best practices for a robust enterprise ready application](https://github.com/AzureAD/azure-activedirectory-library-for-dotnet/wiki/Follow-best-practices-for-a-robust-enterprise-ready-application)
+6. Follow [best practices for a robust enterprise ready application](https://github.com/AzureAD/azure-activedirectory-library-for-java/wiki/Best-Practices-for-a-robust-enterprise-ready-application)
 
     ​
