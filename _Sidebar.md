@@ -1,6 +1,6 @@
 ### Getting started with ADAL Java
 - [Home](https://github.com/AzureAD/azure-activedirectory-library-for-java/wiki)
-- [Why Use ADAL4J](https://github.com/AzureAD/azure-activedirectory-library-for-java/wiki)?
+- [Why Use ADAL4J](https://github.com/AzureAD/azure-activedirectory-library-for-java/wiki/Why-use-ADAL4J?)?
 - [Register your app with AAD](https://docs.microsoft.com/en-us/azure/active-directory/develop/active-directory-integrating-applications)
 - [AuthenticationContext]()
 - [AcquiringTokens]()
