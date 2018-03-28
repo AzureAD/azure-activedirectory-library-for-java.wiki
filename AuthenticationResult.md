@@ -1,4 +1,4 @@
-In all of the authentication flows, methods to acquire tokens return a Future`<AuthenticationResult>`.
+In all of the authentication flows, methods to acquire tokens return a `Future<AuthenticationResult>`.
 
 * `accessToken` for the Web API to access to. This is a string, usually a base64 encoded JWT but the client should never look inside the access token. The format isn't guaranteed to remain stable and it can be encrypted for the resource. People writing code depending on access token content on the client is one of the biggest sources of errors and client logic breaks
 * `refreshToken` 
