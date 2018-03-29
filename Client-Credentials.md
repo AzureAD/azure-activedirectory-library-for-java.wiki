@@ -1,5 +1,3 @@
-#Client Credentials 
-
 There are three types of client secrets in ADAL4J:
 
 - Application Secrets
