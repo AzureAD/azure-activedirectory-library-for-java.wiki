@@ -97,11 +97,11 @@ The acquire token methods for the different flows might require any of the follo
 
 *   ​The [`DeviceCode`](https://github.com/AzureAD/azure-activedirectory-library-for-java/wiki/Device-Code)
 
-* The [`asymmetricKeyCredential`]()  
+* The [`asymmetricKeyCredential`](https://github.com/AzureAD/azure-activedirectory-library-for-java/wiki/Client-Credentials)  
 
-* The [`clientAssertion`]()
+* The [`clientAssertion`](https://github.com/AzureAD/azure-activedirectory-library-for-java/wiki/Client-Credentials)
 
-* The [`ClientAssertion`]()
+* The [`ClientAssertion`](https://github.com/AzureAD/azure-activedirectory-library-for-java/wiki/Client-Credentials)
 
 
 
