@@ -85,15 +85,23 @@ There are many ways of acquiring a token. Some require user interactions through
 
 ### ADAL4J acquireToken overrides
 
-Acquiring a token interactively with ADAL.NET requires to pass:
+The acquire token methods for the different flows might require any of the following: 
 
 * The `resource` for which you want an access token. Here you can pass either the Resource URI of a Web API, or the clientId of the target Web API. Both work, but it's important to realize that the token will contain the resource as requested (audience), and therefore the form to use is the one accepted by the Web API.
 
 * The `clientId` parameter is the clientId/applicationId of the public client application.
 
 * The `redirectUri` is the redirect Uri of the public client application. This is the address to return upon receiving a response from the STS.
+  
+* The `authorizationCode` returned from the authorization code endpoint. This is part of the first step in any of the authorization code flows. 
 
-  ​
+*   ​The [`DeviceCode`](https://github.com/AzureAD/azure-activedirectory-library-for-java/wiki/Device-Code)
 
-* ​
+* The [`asymmetricKeyCredential`]()  
+
+* The [`clientAssertion`]()
+
+* The [`ClientAssertion`]()
+
+
 
