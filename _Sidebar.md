@@ -5,10 +5,8 @@
 - [AuthenticationContext](https://github.com/AzureAD/azure-activedirectory-library-for-java/wiki/Authentication-Context:-a-connection-to-Azure-AD)
 - [Acquiring tokens](https://github.com/AzureAD/azure-activedirectory-library-for-java/wiki/Acquire-tokens)
 - [AuthenticationResult](https://github.com/AzureAD/azure-activedirectory-library-for-java/wiki/AuthenticationResult)
-- [SSO](sso)
 
 ### Configure, build, and test
-- [Build in Gradle](build-in-gradle)
 - [Build in Maven](Maven)
 - [Running tests](Running-Tests)
 - [Fiddler](How-to-listen-to-httpUrlConnection-in-browser-app-from-Fiddler)
