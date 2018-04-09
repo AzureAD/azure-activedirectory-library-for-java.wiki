@@ -13,7 +13,6 @@
 
 ### Advanced topics
 - [Error Handling]()
-- [Auth Telemetry](Telemetry)
 - [Logging](Logging)
 
 ### FAQ & Common Issues
