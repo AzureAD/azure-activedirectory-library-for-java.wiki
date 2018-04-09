@@ -59,7 +59,7 @@ It depends on the type of client application you use and the scenario you need a
 
 
 
-##Debugging
+## Debugging
 
 ### What are the common reasons for failure in using ADAL?
 
