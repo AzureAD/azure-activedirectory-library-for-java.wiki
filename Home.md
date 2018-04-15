@@ -5,7 +5,7 @@ For details about the general Azure AD concepts please refer [https://aka.ms/aad
 
 ## Overview
 
- 1. Learn about the basic usage and concepts in [ADAL4J Basics](https://github.com/AzureAD/azure-activedirectory-library-for-java/wiki/Why-Use-ADAL-4J%3F?).
+ 1. Learn about the basic usage and concepts in [ADAL4J Basics](https://github.com/AzureAD/azure-activedirectory-library-for-java/wiki/ADAL4J-Basics).
 
  2. **Pre-requisite**: Before using ADAL4J you will have to [register your applications with Azure AD](https://docs.microsoft.com/en-us/azure/active-directory/develop/active-directory-integrating-applications).
 
