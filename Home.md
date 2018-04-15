@@ -1,32 +1,24 @@
-Microsoft Azure Active Directory Authentication Library for Java (com.microsoft.aad.adal4j) is an authentication library which enables you to acquire tokens from Azure AD and ADFS, to access protected Web APIs (Microsoft APIs or applications registered with Azure Active Directory). 
+Microsoft Azure Active Directory Library for Java (com.microsoft.aad.adal4j) is an authentication library which enables you to acquire tokens from Azure AD and ADFS to access protected Web APIs (Microsoft APIs or applications registered with Azure Active Directory). 
 
-## Releases
+In this wiki, you can find information about the features, functionality, known issues and other topics related to ADAL4J. 
+For details about the general Azure AD concepts please refer [https://aka.ms/aaddev](https://aka.ms/aaddev).
 
-| Release       | Main Features                                                |
-| ------------- | ------------------------------------------------------------ |
-| Version 1.0.1 | GA release of the API to support Server-2-Server flow, resource owner grant flow for command line apps |
-| Version 1.1.0 | Add raw id_token in `AuthenticationResult`, Add support for WSTRUST2005, Add option to configure proxy for `AuthenticationContext` |
-| Version 1.1.1 | Hotfix release to handle error stream in case of 404         |
-| Version 1.1.2 | Add support for `SSLSocketFactory`                           |
-| Version 1.1.3 | Fixed XXE security bugs                                      |
-| Version 1.2.0 | Add support for RSA keys produced by sunMSCAPI provider, log details about non 200 http responses |
-| Version 1.3.0 | Add `acquireTokenUsingRefreshToken` API, update to nimbus version 5.24.1, throwing `AdalClaimsChallengeException` when claims challenge error occurs, switch to MIT license, add tenant id to user info, add sample of `SSLTunnelSocketFactory` with proxy authentication |
-| Version 1.4.0 | Add personal identifiable information (PII) Logger, Add support for integrated authentication |
+## Overview
 
-## Conceptual Documentation
+ 1. Learn about the basic usage and concepts in [ADAL4J Basics](https://github.com/AzureAD/azure-activedirectory-library-for-java/wiki/Why-Use-ADAL-4J%3F?).
 
-#### Introduction:
+ 2. **Pre-requisite**: Before using ADAL4J you will have to [register your applications with Azure AD](https://docs.microsoft.com/en-us/azure/active-directory/develop/active-directory-integrating-applications).
 
- 1. [Why use ADAL4J](https://github.com/AzureAD/azure-activedirectory-library-for-java/wiki/Why-Use-ADAL-4J%3F?)?
+ 3. Instantiate and configure the [AuthenticationContext](https://github.com/AzureAD/azure-activedirectory-library-for-java/wiki/Authentication-Context:-a-connection-to-Azure-AD) : a connection to Azure AD.
 
- 2. **Pre-requisite**: Before using ADAL4J you will have to register you applications with Azure AD through the Azure portal (https://portal.azure). If you are not familiar with application registration, reading the following article will be valuable: [Integrating applications with Azure Active Directory](https://docs.microsoft.com/en-us/azure/active-directory/develop/active-directory-integrating-applications) 
+ 4. Learn more about the ways to [acquire a token](https://github.com/AzureAD/azure-activedirectory-library-for-java/wiki/Acquire-tokens) using ADAL4J. This returns an [AuthenticationResult](https://github.com/AzureAD/azure-activedirectory-library-for-java/wiki/AuthenticationResult).
 
- 3. Instantiate a [AuthenticationContext](https://github.com/AzureAD/azure-activedirectory-library-for-java/wiki/Authentication-Context:-a-connection-to-Azure-AD) : a connection to Azure AD
+5. [Use an access token]() obtained through ADAL4J to call a protected Web API.
 
- 4. [Acquire a token](https://github.com/AzureAD/azure-activedirectory-library-for-java/wiki/Acquire-tokens) for a user. This returns an [AuthenticationResult](https://github.com/AzureAD/azure-activedirectory-library-for-java/wiki/AuthenticationResult)
+6. Follow [best practices for a robust enterprise ready application](https://github.com/AzureAD/azure-activedirectory-library-for-java/wiki/Best-Practices-for-a-robust-enterprise-ready-application).
 
-5. [Use an access token]() to call a protected Web API
+7. Refer [FAQ](https://github.com/AzureAD/azure-activedirectory-library-for-java/wiki/FAQs) for common issues and known bugs.
 
-6. Follow [best practices for a robust enterprise ready application](https://github.com/AzureAD/azure-activedirectory-library-for-java/wiki/Best-Practices-for-a-robust-enterprise-ready-application)
+8. Track new features and changes in ADAL4J under [Releases](https://github.com/AzureAD/azure-activedirectory-library-for-java/releases).
 
-    ​
+​
