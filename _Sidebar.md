@@ -1,6 +1,6 @@
 ### Getting started with ADAL Java
 - [Home](https://github.com/AzureAD/azure-activedirectory-library-for-java/wiki)
-- [Why Use ADAL4J](https://github.com/AzureAD/azure-activedirectory-library-for-java/wiki/Why-Use-ADAL-4J%3F)?
+- [ADAL4J Basics](https://github.com/AzureAD/azure-activedirectory-library-for-java/wiki/ADAL4J-Basics)
 - [Register your app with AAD](https://docs.microsoft.com/en-us/azure/active-directory/develop/active-directory-integrating-applications)
 - [AuthenticationContext](https://github.com/AzureAD/azure-activedirectory-library-for-java/wiki/Authentication-Context:-a-connection-to-Azure-AD)
 - [Acquiring tokens](https://github.com/AzureAD/azure-activedirectory-library-for-java/wiki/Acquire-tokens)
@@ -12,16 +12,16 @@
 - [Fiddler](How-to-listen-to-httpUrlConnection-in-browser-app-from-Fiddler)
 
 ### Advanced topics
-- [Error Handling]()
+- [Error Handling](Error Handling)
 - [Logging](Logging)
 
 ### FAQ & Common Issues
 - [FAQS](https://github.com/AzureAD/azure-activedirectory-library-for-java/wiki/FAQs)
 
 ### News
-- [Releases]()
+- [Releases](https://github.com/AzureAD/azure-activedirectory-library-for-java/releases)
 
 ### Other resources
-- [ADAL Reference Documentation]()
-- [Code Sample]()
+- [ADAL Reference Documentation](http://javadoc.io/doc/com.microsoft.azure/adal4j)
+- [Code Sample](https://github.com/Azure-Samples/active-directory-java-webapp-openidconnect)
 - [Azure AD Developer guide](https://aka.ms/aaddev)
