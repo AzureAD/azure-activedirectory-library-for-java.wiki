@@ -2,7 +2,7 @@ When users login to Web applications (web sites) using Open Id connect, the web 
 
 Requests for authorization codes are delegated to the developer. To understand how to request an authorization code, see [Authorization code flow](https://docs.microsoft.com/en-us/azure/active-directory/develop/active-directory-protocols-oauth-code).
 
-Upon receiving an authorization code, any of the following acquireTokenByAuthorizationCode overrides can be called to request a token. 
+Upon receiving an authorization code, any of the following acquireTokenByAuthorizationCode overrides can be called to request a token. To see how to integrate the Authentication code flow into a web application, see [AD Java web application sample](https://github.com/Azure-Samples/active-directory-java-webapp-openidconnect)
 
 
 | Returns                        | Method                                                       |
