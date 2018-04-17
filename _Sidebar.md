@@ -7,7 +7,7 @@
 - [AuthenticationResult](https://github.com/AzureAD/azure-activedirectory-library-for-java/wiki/AuthenticationResult)
 
 ### Configure, build, and test
-- [Build in Maven](Maven)
+- [Build with Maven](Maven)
 - [Running tests](Running-Tests)
 - [Fiddler](How-to-listen-to-httpUrlConnection-in-browser-app-from-Fiddler)
 
