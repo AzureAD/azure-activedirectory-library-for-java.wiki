@@ -12,3 +12,4 @@ Then run:
 - `mvn clean`
 - `mvn package`
 
+You should now have a "target" directory with adal4j-1.4.0.jar 
