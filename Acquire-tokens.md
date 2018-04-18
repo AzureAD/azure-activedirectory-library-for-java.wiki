@@ -11,7 +11,7 @@ There are many ways of acquiring a token. Some require user interactions through
 #### Confidential client applications:
 
 - Acquire token **for the application itself** ([client credential]((https://github.com/AzureAD/azure-activedirectory-library-for-java/wiki/ClientCredentials))), and not for a user. This can be used for synching tools, or tools which process users in general, not a particular user.
-- In the case of Web Apps or Web APIs **calling another Web API in the name of the user**, using the [On Behalf Of flow]() (and still identifying the application itself with client credentials) to acquire a token based on some User assertion (SAML for instance, or a JWT token). This can be used for applications which need to access resources of a particular user.
+- In the case of Web Apps or Web APIs **calling another Web API in the name of the user**, using the [On Behalf Of flow](https://github.com/AzureAD/azure-activedirectory-library-for-java/wiki/Service-to-service-calls-on-behalf-of-the-user) (and still identifying the application itself with client credentials) to acquire a token based on some User assertion (SAML for instance, or a JWT token). This can be used for applications which need to access resources of a particular user.
 - **For Web apps**, [acquire tokens by authorization code](https://github.com/AzureAD/azure-activedirectory-library-for-java/wiki/Acquiring-tokens-with-authorization-codes) after letting the user sign-in through the authorization request URL. This is typically the mechanism used by an open id connect application, which lets the user sign-in using Open ID connect, but then wants to access Web APIs for this particular user.
 
 
