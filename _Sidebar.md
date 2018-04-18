@@ -5,6 +5,7 @@
 - [AuthenticationContext](https://github.com/AzureAD/azure-activedirectory-library-for-java/wiki/Authentication-Context:-a-connection-to-Azure-AD)
 - [Acquiring tokens](https://github.com/AzureAD/azure-activedirectory-library-for-java/wiki/Acquire-tokens)
 - [AuthenticationResult](https://github.com/AzureAD/azure-activedirectory-library-for-java/wiki/AuthenticationResult)
+- [Calling a protected API]()
 
 ### Configure, build, and test
 - [Build with Maven](Maven)
