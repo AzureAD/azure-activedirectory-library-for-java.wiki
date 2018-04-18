@@ -4,11 +4,11 @@ Once you have successfully installed Java and Maven, clone the azure-activedirec
 
 From you shell or command line: 
 
-- '$ git clone https://github.com/Azure-Samples/active-directory-java-native-headless.git'
-- '$ cd active-directory-java-native-headless'
+- `$ git clone https://github.com/Azure-Samples/active-directory-java-native-headless.git`
+- `$ cd active-directory-java-native-headless`
 
 Then run: 
 
 - `mvn clean`
-- 'mvn package'
+- `mvn package`
 
