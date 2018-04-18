@@ -8,7 +8,6 @@
 
 ### Configure, build, and test
 - [Build with Maven](Maven)
-- [Running tests](Running-Tests)
 - [Fiddler](How-to-listen-to-httpUrlConnection-in-browser-app-from-Fiddler)
 
 ### Advanced topics
