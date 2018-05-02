@@ -11,7 +11,7 @@
 - [Build with Maven](Maven)
 
 ### Advanced topics
-- [Error Handling]()
+- [Error Handling](https://github.com/AzureAD/azure-activedirectory-library-for-java/wiki/Exceptions-in-ADAL4J)
 - [Logging](Logging)
 
 ### FAQ & Common Issues
