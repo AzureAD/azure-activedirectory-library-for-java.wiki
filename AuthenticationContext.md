@@ -1,9 +1,7 @@
 
 ADAL4J has one class representing a connection to Azure AD: AuthenticationContext.
 
-
-
-### What is AuthenticationContext: 
+### What is AuthenticationContext:
 
 An `AuthenticationContext` represents the authority you want to use for gaining access to resources (ie the authority you refer to when you need tokens). The `AuthenticationContext` is:
 

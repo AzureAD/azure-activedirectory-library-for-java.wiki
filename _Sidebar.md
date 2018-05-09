@@ -2,7 +2,7 @@
 - [Home](https://github.com/AzureAD/azure-activedirectory-library-for-java/wiki)
 - [ADAL4J Basics](https://github.com/AzureAD/azure-activedirectory-library-for-java/wiki/ADAL4J-Basics)
 - [Register your app with AAD](https://docs.microsoft.com/en-us/azure/active-directory/develop/active-directory-integrating-applications)
-- [AuthenticationContext](https://github.com/AzureAD/azure-activedirectory-library-for-java/wiki/Authentication-Context:-a-connection-to-Azure-AD)
+- [AuthenticationContext](https://github.com/AzureAD/azure-activedirectory-library-for-java/wiki/AuthenticationContext)
 - [Acquiring tokens](https://github.com/AzureAD/azure-activedirectory-library-for-java/wiki/Acquire-tokens)
 - [AuthenticationResult](https://github.com/AzureAD/azure-activedirectory-library-for-java/wiki/AuthenticationResult)
 - [Calling a protected API](https://github.com/AzureAD/azure-activedirectory-library-for-java/wiki/Using-the-acquired-token-to-call-a-protected-Web-API)

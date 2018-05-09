@@ -5,20 +5,18 @@ For details about the general Azure AD concepts please refer [https://aka.ms/aad
 
 ## Overview
 
- 1. Learn about the basic usage and concepts in [ADAL4J Basics](https://github.com/AzureAD/azure-activedirectory-library-for-java/wiki/ADAL4J-Basics).
+1. Learn about the basic usage and concepts in [ADAL4J Basics](https://github.com/AzureAD/azure-activedirectory-library-for-java/wiki/ADAL4J-Basics).
 
- 2. **Pre-requisite**: Before using ADAL4J you will have to [register your applications with Azure AD](https://docs.microsoft.com/en-us/azure/active-directory/develop/active-directory-integrating-applications).
+2. **Pre-requisite**: Before using ADAL4J you will have to [register your applications with Azure AD](https://docs.microsoft.com/en-us/azure/active-directory/develop/active-directory-integrating-applications).
 
- 3. Instantiate and configure the [AuthenticationContext](https://github.com/AzureAD/azure-activedirectory-library-for-java/wiki/Authentication-Context:-a-connection-to-Azure-AD) : a connection to Azure AD.
+3. Instantiate and configure the [AuthenticationContext](https://github.com/AzureAD/azure-activedirectory-library-for-java/wiki/Authentication-Context:-a-connection-to-Azure-AD) : a connection to Azure AD.
 
- 4. Learn more about the ways to [acquire a token](https://github.com/AzureAD/azure-activedirectory-library-for-java/wiki/Acquire-tokens) using ADAL4J. This returns an [AuthenticationResult](https://github.com/AzureAD/azure-activedirectory-library-for-java/wiki/AuthenticationResult).
+4. Learn more about the ways to [acquire a token](https://github.com/AzureAD/azure-activedirectory-library-for-java/wiki/Acquire-tokens) using ADAL4J. This returns an [AuthenticationResult](https://github.com/AzureAD/azure-activedirectory-library-for-java/wiki/AuthenticationResult).
 
-5. [Use an access token]() obtained through ADAL4J to call a protected Web API.
+5. Follow [best practices for a robust enterprise ready application](https://github.com/AzureAD/azure-activedirectory-library-for-java/wiki/Best-Practices-for-a-robust-enterprise-ready-application).
 
-6. Follow [best practices for a robust enterprise ready application](https://github.com/AzureAD/azure-activedirectory-library-for-java/wiki/Best-Practices-for-a-robust-enterprise-ready-application).
+6. Refer [FAQ](https://github.com/AzureAD/azure-activedirectory-library-for-java/wiki/FAQs) for common issues and known bugs.
 
-7. Refer [FAQ](https://github.com/AzureAD/azure-activedirectory-library-for-java/wiki/FAQs) for common issues and known bugs.
-
-8. Track new features and changes in ADAL4J under [Releases](https://github.com/AzureAD/azure-activedirectory-library-for-java/releases).
+7. Track new features and changes in ADAL4J under [Releases](https://github.com/AzureAD/azure-activedirectory-library-for-java/releases).
 
 ​
