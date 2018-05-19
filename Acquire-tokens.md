@@ -4,7 +4,7 @@ There are many ways of acquiring a token. Some require user interactions while o
 
 ### Public client applications:
 
-- will often acquire token interactively, having the user sign-in.
+- Will often acquire token interactively, having the user sign-in. Acquire tokens by [authorization code](https://github.com/AzureAD/azure-activedirectory-library-for-java/wiki/Acquiring-tokens-with-authorization-codes) after letting the user sign-in through the authorization request URL.
 - It's also possible (but not recommended) to [get a token with a username and password](https://github.com/AzureAD/azure-activedirectory-library-for-java/wiki/Acquiring-Tokens-with-username-and-password)
 - Finally, for applications running on devices which don't have a web browser, it's possible to acquire a token through the [device code](https://github.com/AzureAD/azure-activedirectory-library-for-java/wiki/Device-Code) mechanism, which provides the user with a URL and a code. The user goes to a web browser on another device, enters the code and signs-in, and then Azure AD returns back a token to the browser-less device.
 
@@ -85,6 +85,7 @@ For public clients:
 | ------------------------------ | ------------------------------------------------------------ |
 | `Future<AuthenticationResult>` | `acquireTokenByRefreshToken(String refreshToken, String clientId, String resource, AuthenticationCallback callback)` |
 | `Future<AuthenticationResult>` | `acquireTokenByRefreshToken(String refreshToken, String clientId, AuthenticationCallback callback)` |
+
 ### ADAL4J acquireToken parameters
 
 The acquire token methods for the different flows might require any of the following parameters:

@@ -2,14 +2,14 @@ To be able to build with maven, you need a working installation of [Java](http:/
 
 Once you have successfully installed Java and Maven, clone the azure-activedirectory-library-for-java repository.
 
-From you shell or command line: 
+From you shell or command line:
 
-- `$ git clone https://github.com/Azure-Samples/active-directory-java-native-headless.git`
-- `$ cd active-directory-java-native-headless`
+- `$ git clone https://github.com/AzureAD/azure-activedirectory-library-for-java.git`
+- `$ cd azure-activedirectory-library-for-java`
 
-Then run: 
+Then run:
 
 - `mvn clean`
 - `mvn package`
 
-You should now have a "target" directory with adal4j-1.4.0.jar 
+You should now have a "target" directory with adal4j-1.4.0.jar
