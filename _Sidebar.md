@@ -23,5 +23,5 @@
 
 ### Other resources
 - [ADAL Reference Documentation](http://javadoc.io/doc/com.microsoft.azure/adal4j)
-- [Code Sample](https://github.com/Azure-Samples/active-directory-java-webapp-openidconnect)
+- [Code Samples](Code-samples)
 - [Azure AD Developer guide](https://aka.ms/aaddev)
