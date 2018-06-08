@@ -9,6 +9,7 @@
 
 ### Configure, build, and test
 - [Build with Maven](Maven)
+- [Fiddler](https://github.com/AzureAD/azure-activedirectory-library-for-java/wiki/Fiddler)
 
 ### Advanced topics
 - [Error Handling](https://github.com/AzureAD/azure-activedirectory-library-for-java/wiki/Exceptions-in-ADAL4J)
