@@ -18,7 +18,7 @@ Add the below dependency to your `pom.xml` file.
 <dependency>
     <groupId>com.microsoft.azure</groupId>
     <artifactId>adal4j</artifactId>
-    <version>1.6.0</version>
+    <version>1.6.1</version>
 </dependency>
 ```
 
@@ -27,7 +27,7 @@ Add the below dependency to your `pom.xml` file.
 Add the following dependency to your `build.gradle` file.
 
 ```
-compile group: 'com.microsoft.azure', name: 'adal4j', version: '1.6.0'
+compile group: 'com.microsoft.azure', name: 'adal4j', version: '1.6.1'
 ```
 
 ### Usage
