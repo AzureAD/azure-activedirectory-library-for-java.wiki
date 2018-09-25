@@ -31,11 +31,18 @@ There are many ways of acquiring a token. Some require user interactions while o
 | `Future<DeviceCode>`           | `acquireDeviceCode(String clientId, String resource, AuthenticationCallback<DeviceCode> callback)` |
 | `Future<AuthenticationResult>` | `acquireTokenByDeviceCode(DeviceCode deviceCode, AuthenticationCallback callback)` |
 
-#### User-Name Password flow
+#### UserName Password flow
 
 | Returns                        | Method                                                       |
 | ------------------------------ | ------------------------------------------------------------ |
 | `Future<AuthenticationResult>` | `acquireToken(String resource, String clientId, String username, String password, AuthenticationCallback callback)` |
+
+#### Windows Integrated Auth flow
+
+You can perform the Windows Integrated Auth flow by using the above acquireToken method with password set to NULL as follows:
+`acquireToken(resource, clientId, username, null, callback)`
+
+Make sure to run the [Kinit tool](https://docs.oracle.com/javase/7/docs/technotes/tools/windows/kinit.html) to set up the TGT cache before running the Windows Integrated Auth flow.
 
 ### Confidential Client flows:
 
