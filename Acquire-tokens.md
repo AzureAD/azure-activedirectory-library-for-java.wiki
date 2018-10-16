@@ -115,4 +115,3 @@ The acquire token methods for the different flows might require any of the follo
 
 * The [`clientAssertion`](https://github.com/AzureAD/azure-activedirectory-library-for-java/wiki/Client-Credentials)
 
-* The [`clientAssertion`](https://github.com/AzureAD/azure-activedirectory-library-for-java/wiki/Client-Credentials)
