@@ -24,6 +24,8 @@ There are many ways of acquiring a token. Some require user interactions while o
 | ------------------------------ | ------------------------------------------------------------ |
 | `Future<AuthenticationResult>` | `acquireTokenByAuthorizationCode(String authorizationCode, String resource, String clientId, URI redirectUri, AuthenticationCallback callback)` |
 
+Note: Your app will need to obtain an authorizationCode to be passed into the above method by making the request to the AAD service. 
+
 #### Device Code flow
 
 | Returns                        | Method                                                       |
@@ -56,6 +58,8 @@ Make sure to run the [Kinit tool](https://docs.oracle.com/javase/7/docs/technote
 | `Future<AuthenticationResult>` | `acquireTokenByAuthorizationCode(String authorizationCode, URI redirectUri, ClientAssertion clientAssertion, String resource, AuthenticationCallback callback)` |
 | `Future<AuthenticationResult>` | `acquireTokenByAuthorizationCode(String authorizationCode, URI redirectUri, ClientCredential credential, AuthenticationCallback callback)` |
 | `Future<AuthenticationResult>` | `acquireTokenByAuthorizationCode(String authorizationCode, URI redirectUri, ClientCredential credential, String resource, AuthenticationCallback callback)` |
+
+Note: Your app will need to obtain an authorizationCode to be passed into the above method by making the request to the AAD service. Here is a sample showing this flow: https://github.com/Azure-Samples/active-directory-java-webapp-openidconnect.
 
 #### Client Credential flow
 
