@@ -1,4 +1,4 @@
-Microsoft Azure Active Directory Library for Java (com.microsoft.aad.adal4j) is an authentication library which enables you to acquire tokens from Azure AD and ADFS to access protected Web APIs (Microsoft APIs or applications registered with Azure Active Directory). 
+Microsoft Azure Active Directory Library for Java (com.microsoft.azure.adal4j) is an authentication library which enables you to acquire tokens from Azure AD and ADFS to access protected Web APIs (Microsoft APIs or applications registered with Azure Active Directory). 
 
 In this wiki, you can find information about the features, functionality, known issues and other topics related to ADAL4J. 
 For details about the general Azure AD concepts please refer [https://aka.ms/aaddev](https://aka.ms/aaddev).
