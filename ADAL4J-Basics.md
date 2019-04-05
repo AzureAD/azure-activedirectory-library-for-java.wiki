@@ -1,4 +1,4 @@
-ADAL4J(com.microsoft.aad.adal4j) enables developers of applications running on the Java virtual machine to acquire [tokens](https://docs.microsoft.com/en-us/azure/active-directory/develop/active-directory-dev-glossary#security-token) in order to call secured Web APIs. These Web APIs can be the [Microsoft Graph](https://graph.microsoft.io), or 3rd party Web APIs.
+ADAL4J(com.microsoft.azure.adal4j) enables developers of applications running on the Java virtual machine to acquire [tokens](https://docs.microsoft.com/en-us/azure/active-directory/develop/active-directory-dev-glossary#security-token) in order to call secured Web APIs. These Web APIs can be the [Microsoft Graph](https://graph.microsoft.io), or 3rd party Web APIs.
 
 ### ADAL4J supports multiple application architectures
 
