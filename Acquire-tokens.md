@@ -111,7 +111,7 @@ The acquire token methods for the different flows might require any of the follo
 
 * The `refreshToken` is the token used to refresh the AAD session and exchange for a renewed access token.
 
-* The `userAssertion` is a JWT assertion representing the user's identity in the absence of user interaction used to acquire token for a downstream API.
+* The `userAssertion` is a JWT assertion representing the user's identity in the absence of user interaction used to acquire token for a downstream API, when doing the On-Behalf-of flow. 
 
 * ​The [`DeviceCode`](https://github.com/AzureAD/azure-activedirectory-library-for-java/wiki/Device-Code)
 
